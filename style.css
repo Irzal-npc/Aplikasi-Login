@@ -1,0 +1,150 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* BACKGROUND DARK MODE */
+body {
+    height: 100vh;
+    background: radial-gradient(circle at top, #2c2f36, #1a1c22, #0e0f13);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* CARD GLASS DARK */
+.container {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px 40px;
+    border-radius: 18px;
+
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+
+    color: #e7e7e7;
+    animation: fadeIn 0.7s ease;
+}
+
+/* ANIMASI FADE-IN */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 600;
+    color: #fff;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+label {
+    font-size: 14px;
+    color: #cfcfcf;
+}
+
+/* INPUT FIELD DARK + NEON OUTLINE */
+input {
+    padding: 12px;
+    border-radius: 10px;
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.07);
+
+    color: #fff;
+    font-size: 15px;
+    outline: none;
+    transition: 0.25s ease-in-out;
+}
+
+input::placeholder {
+    color: rgba(200, 200, 200, 0.6);
+}
+
+input:focus {
+    border-color: #6d7dff;
+    box-shadow: 0 0 8px #6d7dff;
+    background: rgba(255, 255, 255, 0.13);
+}
+
+/* BUTTON */
+button {
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 10px;
+
+    background: #6d7dff;
+    border: none;
+
+    color: #fff;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: transform 0.25s, background 0.25s;
+}
+
+button:hover {
+    background: #5665ff;
+    transform: scale(1.04);
+}
+
+/* TEXT */
+p {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+a {
+    color: #8ea0ff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+    opacity: 0.8;
+}
+
+/* ALERT MESSAGE */
+.error, .success {
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: 500;
+    animation: fadeIn 0.4s ease;
+}
+
+/* ERROR RED */
+.error {
+    background: rgba(255, 70, 70, 0.15);
+    border: 1px solid rgba(255, 70, 70, 0.5);
+    color: #ff9c9c;
+}
+
+/* SUCCESS GREEN */
+.success {
+    background: rgba(80, 255, 120, 0.15);
+    border: 1px solid rgba(80, 255, 120, 0.5);
+    color: #b6ffb6;
+}
